@@ -1,16 +1,35 @@
-# balloon_pop_adventure
+# Balloon Pop Adventure
 
-A new Flutter project.
+Balloon Pop Adventure is a fun and interactive Flutter game designed for children aged 3–8 years.
 
-## Getting Started
+Players tap floating balloons to pop them, earn stars, and try to achieve the highest score before the timer runs out.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Colorful Animated Balloons
+- Tap-to-Pop Interaction
+- Score Tracking
+- Countdown Timer
+- Reward / Win Screen
+- Child-Friendly Design
+- Sound Effects
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## How to Play
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Tap the floating balloons.
+2. Each popped balloon earns a star.
+3. Keep popping balloons before time runs out.
+4. View your final score on the reward screen.
+
+## Tech Stack
+
+- Flutter
+- Riverpod
+- GoRouter
+- Audioplayers
+
+Assignment Information
+
+This project was developed as part of the Sprout Internship Assignment.
+
+Developer: Raj Gupta
